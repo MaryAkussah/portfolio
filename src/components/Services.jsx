@@ -149,11 +149,7 @@ function ServiceDetail({ service, index }) {
             ))}
           </div>
 
-          <div className="mt-8 grid sm:grid-cols-2 gap-4">
-            <div className="rounded-2xl bg-slate-50 dark:bg-slate-900/40 border border-slate-200 dark:border-slate-700 p-5">
-              <p className="text-xs font-semibold uppercase tracking-widest text-slate-500 dark:text-slate-400">Ideal for</p>
-              <p className="mt-2 text-sm text-slate-700 dark:text-slate-300 leading-relaxed">{service.idealFor}</p>
-            </div>
+          <div className="mt-8">
             <div className="rounded-2xl bg-amber-400/10 border border-amber-400/30 p-5">
               <p className="text-xs font-semibold uppercase tracking-widest text-amber-700 dark:text-amber-400">Proven experience</p>
               <p className="mt-2 text-sm text-slate-700 dark:text-slate-300 leading-relaxed">{service.proof}</p>
