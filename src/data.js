@@ -1,6 +1,6 @@
 export const profile = {
   name: "Mary Immaculata Akussah",
-  title: "Frontend Developer & Cloud Engineer",
+  title: "Frontend Developer, Cloud Engineer & Product Manager",
   email: "maryakussah123@gmail.com",
   phone: "+233 54 072 2872",
   city: "Greater Accra, Ghana",
@@ -12,6 +12,7 @@ export const profile = {
 export const aboutBio = [
   "I'm a Frontend Developer and Cloud Engineer based in Accra, Ghana. I build responsive, accessible web applications with React, Next.js, TypeScript and Tailwind CSS, from marketing sites to full role-based dashboards.",
   "On the cloud side, I design serverless and containerized solutions on AWS, with CI/CD pipelines powered by Docker, Terraform and GitHub Actions. My background in IT audit and GRC means I build with security, compliance and reliability in mind from day one.",
+  "Most recently, I've stepped into product management as Product Manager at TYP, turning the needs of schools, students and tutors into clear requirements and well-planned releases, backed by a Diploma in Product Management.",
 ];
 
 export const navLinks = [
@@ -40,6 +41,10 @@ export const skillGroups = [
     skills: ["AWS EC2 / S3 / Lambda", "VPC & IAM", "CloudFormation", "CloudWatch / CloudTrail", "ECS / EKS", "Route 53 / CloudFront", "Terraform", "GitHub Actions"],
   },
   {
+    category: "Product Management",
+    skills: ["Product Strategy", "Requirements Gathering", "User Research & Feedback", "Roadmapping & Prioritisation", "Release Planning", "Cross-functional Collaboration"],
+  },
+  {
     category: "Containerization",
     skills: ["Docker", "Kubernetes"],
   },
@@ -53,7 +58,7 @@ export const skillGroups = [
   },
   {
     category: "Other Skills",
-    skills: ["Microsoft Office", "Annotation", "Digital Skills"],
+    skills: ["Microsoft Office", "Data Annotation", "Data Entry", "Digital Marketing", "Customer Service", "Digital Skills"],
   },
 ];
 
@@ -92,8 +97,8 @@ export const projects = [
     title: "Winners Family School",
     subtitle: "K12 School Website",
     tagline: "School Website",
-    url: "https://winnersfamilyschool.vercel.app",
-    label: "winnersfamilyschool.vercel.app",
+    url: "https://winnersfamilyschool.com",
+    label: "winnersfamilyschool.com",
     stack: ["React", "TypeScript", "Vite", "React Router"],
     description:
       "A responsive, multi-page website (10+ routes) for a K12 school with a token-driven design system for visual consistency.",
@@ -150,11 +155,26 @@ export const experience = [
   {
     type: "cloud",
     role: "Technical Operations & Content Systems Lead",
-    period: "May 2026 - Present · 5 mos",
+    period: "May 2026",
+    current: true,
     place: "Africa Web3 Institute, Ghana",
     bullets: [
       "Manage and monitor the organization's hosting, email, website, and technical environments to ensure reliable operations.",
       "Support frontend and backend development, software hosting, and continuous website enhancements.",
+    ],
+  },
+  {
+    type: "product",
+    role: "Product Manager",
+    period: "Jan 2026",
+    current: true,
+    place: "TYP (Testing Your Preparedness)",
+    url: "https://testingyourpreparedness.com",
+    bullets: [
+      "Turn the needs of schools, students and tutors into clear product requirements across 5 user roles: Super Admin, Content Admin, School Admin, Student and Tutor.",
+      "Prioritise the product backlog and plan releases so the most valuable features ship first.",
+      "Work closely with engineering to deliver features, and build frontend features myself with Next.js, TypeScript and Tailwind CSS.",
+      "Gather and analyse user feedback to decide what to improve next.",
     ],
   },
   {
@@ -228,14 +248,25 @@ export const experience = [
 ];
 
 export const certifications = [
-  { name: "AWS Cloud Solutions Architect Associate", issuer: "Amazon Web Services (AWS)" },
-  { name: "AWS Cloud Practitioner Essentials", issuer: "Amazon Web Services (AWS)" },
+  {
+    name: "AWS Certified Solutions Architect Associate",
+    issuer: "Amazon Web Services (AWS)",
+    url: "https://www.credly.com/badges/6114757e-fb6d-43e5-883e-f5de7b4d5cd2/public_url",
+  },
+  {
+    name: "AWS Certified Cloud Practitioner",
+    issuer: "Amazon Web Services (AWS)",
+    url: "https://www.credly.com/badges/cde63883-62ae-43dd-aaa4-5287a678398e/public_url",
+  },
+  {
+    name: "Diploma in Product Management",
+    issuer: "Alison",
+    url: "https://alison.com/verify/1cfd7a2070",
+  },
   { name: "Cybersecurity GRC-IT Audit Certification", issuer: "" },
   { name: "Software Development", issuer: "Amalitech" },
-  { name: "AWS Knowledge: Cloud Essentials", issuer: "Amazon Web Services (AWS)" },
   { name: "Essentials of Prompt Engineering", issuer: "" },
   { name: "Exploring AI", issuer: "" },
-  { name: "Career Preparation", issuer: "" },
 ];
 
 export const services = [
@@ -282,6 +313,28 @@ export const services = [
     idealFor: "Teams moving to the cloud, or wanting faster, more reliable and automated deployments.",
     metric: { value: "99.9%", label: "uptime on a Kubernetes platform with zero-downtime deploys" },
     proof: "Delivered serverless, secure-storage and containerized DevOps projects on AWS.",
+  },
+  {
+    id: "product",
+    icon: "product",
+    title: "Product Management",
+    tagline: "From user needs to shipped features",
+    description:
+      "Turning user needs into clear requirements, prioritised roadmaps and well-planned releases, working hand in hand with engineering to ship products people actually use.",
+    included: [
+      "Product discovery & user research",
+      "Requirements & user stories",
+      "Roadmapping & backlog prioritisation",
+      "Release planning",
+      "Designing for multiple user roles",
+      "Collaboration with engineering & design",
+      "User feedback loops & iteration",
+      "Hands-on frontend delivery when needed",
+    ],
+    tools: ["Product Strategy", "Requirements Gathering", "User Stories", "Roadmapping", "Prioritisation", "Release Planning", "User Feedback", "Next.js"],
+    idealFor: "Startups and edtech or SaaS teams that need someone to shape the product and keep delivery on track.",
+    metric: { value: "5", label: "user roles shaped into one product at TYP" },
+    proof: "Product Manager at TYP (Testing Your Preparedness), with a Diploma in Product Management from Alison.",
   },
   {
     id: "grc",

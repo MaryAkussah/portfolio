@@ -3,12 +3,13 @@ import { Link } from "react-router-dom";
 import { services, processSteps } from "../data.js";
 import SectionHeading from "./SectionHeading.jsx";
 import Reveal from "./Reveal.jsx";
-import { IconCode, IconMarketing, IconCloud, IconShield, IconCheck, IconChevronRight } from "./icons.jsx";
+import { IconCode, IconMarketing, IconCloud, IconShield, IconSparkles, IconCheck, IconChevronRight } from "./icons.jsx";
 import { fadeUp, staggerContainer, liftHover, bounceHover, viewportOnce } from "../motion.js";
 
 const MotionLink = motion(Link);
 
 const iconMap = {
+  product: IconSparkles,
   code: IconCode,
   cloud: IconCloud,
   shield: IconShield,
@@ -28,7 +29,7 @@ function Overview() {
       whileInView="visible"
       viewport={viewportOnce}
       variants={staggerContainer(0.1)}
-      className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"
+      className="grid sm:grid-cols-2 lg:grid-cols-5 gap-5"
     >
       {services.map((service, i) => {
         const Icon = iconMap[service.icon];
@@ -39,7 +40,7 @@ function Overview() {
             onClick={() => scrollToService(service.id)}
             variants={fadeUp}
             {...liftHover}
-            className="group relative text-left rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/60 p-7 hover:border-amber-400/60 hover:shadow-xl hover:shadow-slate-900/5 transition-[border-color,box-shadow] duration-300 overflow-hidden"
+            className="group relative flex flex-col items-start justify-start text-left rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/60 p-7 hover:border-amber-400/60 hover:shadow-xl hover:shadow-slate-900/5 transition-[border-color,box-shadow] duration-300 overflow-hidden"
           >
             <span className="absolute top-5 right-6 font-display text-4xl font-extrabold text-slate-100 dark:text-slate-700/60 select-none">
               0{i + 1}
@@ -57,7 +58,7 @@ function Overview() {
             <p className="relative mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
               {service.tagline}
             </p>
-            <span className="relative mt-5 inline-flex items-center gap-1 text-sm font-medium text-amber-600 dark:text-amber-400">
+            <span className="relative mt-auto pt-5 inline-flex items-center gap-1 text-sm font-medium text-amber-600 dark:text-amber-400">
               Learn more
               <IconChevronRight className="w-4 h-4 rotate-90 transition-transform group-hover:translate-y-0.5" />
             </span>
@@ -226,7 +227,7 @@ function CallToAction() {
           Have a project in mind?
         </h3>
         <p className="mt-4 text-slate-300">
-          Whether it's a new website, a move to the cloud or getting audit-ready, I'd love to hear about it.
+          Whether it's shaping a new product, building a website, moving to the cloud or getting audit-ready, I'd love to hear about it.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-4">
           <MotionLink
@@ -258,7 +259,7 @@ export default function Services() {
         <SectionHeading
           eyebrow="What I Offer"
           title="My Services"
-          description="From pixel-perfect interfaces to secure cloud infrastructure and compliance. End-to-end support for your digital projects."
+          description="From product strategy and pixel-perfect interfaces to secure cloud infrastructure and compliance. End-to-end support for your digital projects."
         />
 
         <Overview />

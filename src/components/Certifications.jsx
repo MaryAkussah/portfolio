@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { certifications } from "../data.js";
 import SectionHeading from "./SectionHeading.jsx";
-import { IconBadge } from "./icons.jsx";
+import { IconBadge, IconExternal } from "./icons.jsx";
 import { fadeUp, staggerContainer, liftHover, viewportOnce } from "../motion.js";
 
 export default function Certifications() {
@@ -33,6 +33,17 @@ export default function Certifications() {
               </h4>
               {cert.issuer && (
                 <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">{cert.issuer}</p>
+              )}
+              {cert.url && (
+                <a
+                  href={cert.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-amber-600 dark:text-amber-400 hover:underline"
+                >
+                  Verify credential
+                  <IconExternal className="w-3.5 h-3.5" />
+                </a>
               )}
             </motion.div>
           ))}

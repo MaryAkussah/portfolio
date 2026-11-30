@@ -17,6 +17,7 @@ import {
   IconDatabase,
   IconShield,
   IconOffice,
+  IconSparkles,
 } from "./icons.jsx";
 import { fadeUp, scaleIn, staggerContainer, liftHover, bounceHover, viewportOnce } from "../motion.js";
 
@@ -35,6 +36,7 @@ const socials = [
 ];
 
 const groupIcons = {
+  "Product Management": IconSparkles,
   "Frontend Development": IconCode,
   "Cloud & DevOps": IconCloud,
   Containerization: IconBox,
