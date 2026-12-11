@@ -26,7 +26,7 @@ export const navLinks = [
 ];
 
 export const stats = [
-  { label: "Featured Projects", value: 6 },
+  { label: "Featured Projects", value: 7 },
   { label: "Years of Experience", value: 5 },
   { label: "AWS Certifications", value: 2 },
 ];
@@ -75,6 +75,22 @@ export const projects = [
     bullets: [
       "Built the full exam-taking interface: countdown timer, question navigation, submission flow, and a results dashboard with score, rank, and percentile breakdowns.",
       "Built multi-step onboarding wizards for schools, students, and tutors, plus a course marketplace with catalog browsing, filtering, and purchase flow.",
+    ],
+    status: "Live",
+  },
+  {
+    title: "Africa Web3 Institute",
+    subtitle: "Pan-African Web3 Policy Think Tank Website",
+    tagline: "Web3 Policy Think Tank",
+    url: "https://www.africaweb3institute.org",
+    label: "africaweb3institute.org",
+    stack: ["React", "Vite", "Tailwind CSS", "React Router", "Framer Motion"],
+    description:
+      "The official website of a pan-African public policy think tank driving blockchain innovation, digital asset policy and Web3 research across 18+ African nations.",
+    bullets: [
+      "Built the core pages that form the foundation of the site with React, Vite and Tailwind CSS.",
+      "Manage the website environments across Vercel and Namecheap, including deployments, domain and DNS settings.",
+      "Handle all hosting and application configuration to keep the production environment secure and reliable.",
     ],
     status: "Live",
   },
@@ -158,6 +174,7 @@ export const experience = [
     period: "May 2026",
     current: true,
     place: "Africa Web3 Institute, Ghana",
+    url: "https://www.africaweb3institute.org",
     bullets: [
       "Manage and monitor the organization's hosting, email, website, and technical environments to ensure reliable operations.",
       "Support frontend and backend development, software hosting, and continuous website enhancements.",
@@ -289,7 +306,7 @@ export const services = [
     ],
     tools: ["React", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS", "shadcn/ui", "Vite", "React Router", "Bootstrap", "Playwright"],
     metric: { value: "20%", label: "faster page loads after refactoring React components" },
-    proof: "Built TYP, BestMart and Winners Family School, all live in production.",
+    proof: "Built TYP, Africa Web3 Institute, BestMart and Winners Family School, all live in production.",
   },
   {
     id: "cloud",
